@@ -1,0 +1,84 @@
+[gd_scene format=3 uid="uid://ckj3kxsy0hqf3"]
+
+[ext_resource type="Script" uid="uid://djsuqdxo2w5wb" path="res://Scripts/Shop.gd" id="1_iidq5"]
+[ext_resource type="Texture2D" uid="uid://xenj80x2akiy" path="res://Assets/BGMenu.png" id="2_iidq5"]
+
+[node name="Shop" type="Control" unique_id=1380410404]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+script = ExtResource("1_iidq5")
+
+[node name="Background" type="TextureRect" parent="." unique_id=98806474]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_right = 1113.0
+offset_bottom = 606.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("2_iidq5")
+expand_mode = 1
+
+[node name="TitleLabel" type="Label" parent="." unique_id=875385664]
+layout_mode = 0
+offset_left = 425.0
+offset_top = 64.0
+offset_right = 632.0
+offset_bottom = 107.0
+text = "SHOPPING"
+
+[node name="MoneyLabel" type="Label" parent="." unique_id=1800488181]
+layout_mode = 0
+offset_left = 436.0
+offset_top = 119.0
+offset_right = 613.0
+offset_bottom = 186.0
+text = "money"
+
+[node name="ItemsContainer" type="HBoxContainer" parent="." unique_id=1533379783]
+layout_mode = 0
+offset_left = 298.0
+offset_top = 199.0
+offset_right = 676.0
+offset_bottom = 407.0
+alignment = 1
+
+[node name="BandejaBotao" type="Button" parent="ItemsContainer" unique_id=1116780335]
+layout_mode = 2
+
+[node name="PacienciaBotao" type="Button" parent="ItemsContainer" unique_id=1572776548]
+layout_mode = 2
+
+[node name="CookieBotao" type="Button" parent="ItemsContainer" unique_id=1828487394]
+layout_mode = 2
+
+[node name="ErvaDeGatoBotao" type="Button" parent="ItemsContainer" unique_id=996171708]
+layout_mode = 2
+
+[node name="NextButton" type="Button" parent="." unique_id=1466222357]
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = 407.0
+offset_top = 433.0
+offset_right = 697.0
+offset_bottom = 515.0
+grow_horizontal = 2
+grow_vertical = 0
+
+[node name="Label" type="Label" parent="." unique_id=1059906968]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 23.0
+
+[connection signal="pressed" from="ItemsContainer/BandejaBotao" to="." method="_on_bandeja_botao_pressed"]
+[connection signal="pressed" from="ItemsContainer/PacienciaBotao" to="." method="_on_paciencia_botao_pressed"]
+[connection signal="pressed" from="ItemsContainer/CookieBotao" to="." method="_on_cookie_botao_pressed"]
+[connection signal="pressed" from="ItemsContainer/ErvaDeGatoBotao" to="." method="_on_erva_de_gato_botao_pressed"]
+[connection signal="pressed" from="NextButton" to="." method="_on_next_button_pressed"]

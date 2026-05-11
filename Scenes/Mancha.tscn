@@ -1,0 +1,19 @@
+[gd_scene format=3 uid="uid://dvk24ked62jcj"]
+
+[ext_resource type="Script" uid="uid://chtaw8lpieke4" path="res://Scripts/Mancha.gd" id="1_1k0sj"]
+[ext_resource type="Texture2D" uid="uid://cae538l7qmfyk" path="res://Assets/Planta/mancha.png" id="2_clxak"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_1o18x"]
+size = Vector2(58, 60.5)
+
+[node name="Mancha" type="Area2D" unique_id=2060452622]
+script = ExtResource("1_1k0sj")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1048869082]
+position = Vector2(31, 31)
+scale = Vector2(1.8125, 1.8125)
+texture = ExtResource("2_clxak")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=393477601]
+position = Vector2(30, 29.75)
+shape = SubResource("RectangleShape2D_1o18x")

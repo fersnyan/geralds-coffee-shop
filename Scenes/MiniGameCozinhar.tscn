@@ -1,0 +1,167 @@
+[gd_scene format=3 uid="uid://b5re4auorotb3"]
+
+[ext_resource type="Script" uid="uid://cuja5p8othlj6" path="res://Scripts/MiniGameCozinhar.gd" id="1_mc383"]
+[ext_resource type="Texture2D" uid="uid://cdsan5wn2rl5t" path="res://Assets/MiniGameCozinhar.png" id="1_rxg83"]
+[ext_resource type="Texture2D" uid="uid://dk5xer3ifvguk" path="res://Assets/Maquinas/Frigideira.png" id="2_1r6t2"]
+[ext_resource type="Script" uid="uid://ycrauule0wp4" path="res://Scripts/Espatula.gd" id="3_0xqmf"]
+[ext_resource type="Texture2D" uid="uid://bm3uw2vanhhsj" path="res://Assets/UI/Ingredientes/ManteigaInteira.png" id="4_iuyeg"]
+[ext_resource type="Texture2D" uid="uid://b8guavf5btsml" path="res://Assets/UI/Espatulas.png" id="4_mc383"]
+[ext_resource type="Texture2D" uid="uid://h3u5hovnomut" path="res://Assets/UI/Comida/icone_ervadegato.png" id="4_v1oou"]
+[ext_resource type="Texture2D" uid="uid://dyvf3p5kbaupu" path="res://Assets/UI/Ingredientes/Acucar.png" id="6_75iwt"]
+[ext_resource type="FontFile" uid="uid://brytemm62wy8j" path="res://Assets/Fonts/PressStart2P-Regular.ttf" id="7_301ti"]
+[ext_resource type="Texture2D" uid="uid://dm8gdvw630sl5" path="res://Assets/UI/BotaoX.png" id="8_75iwt"]
+
+[sub_resource type="Gradient" id="Gradient_75iwt"]
+offsets = PackedFloat32Array(0, 0.98421055, 1)
+colors = PackedColorArray(1, 1, 1, 1, 0.06557375, 0.06557375, 0.06557375, 1, 0, 0, 0, 1)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_1f5q4"]
+gradient = SubResource("Gradient_75iwt")
+fill = 1
+fill_from = Vector2(0.52136755, 0.5)
+fill_to = Vector2(0.36324787, 0.17521368)
+
+[sub_resource type="CanvasItemMaterial" id="CanvasItemMaterial_75iwt"]
+light_mode = 1
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_0xqmf"]
+radius = 174.04597
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_1f5q4"]
+radius = 36.013885
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_iuyeg"]
+radius = 28.071337
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_duefp"]
+size = Vector2(59, 66)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_1f5q4"]
+size = Vector2(25, 26)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_eb12q"]
+size = Vector2(47, 277.5)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_v1oou"]
+size = Vector2(92, 127)
+
+[node name="MiniGameCozinhar" type="Node2D" unique_id=1461817740]
+script = ExtResource("1_mc383")
+
+[node name="Background" type="TextureRect" parent="." unique_id=1850353163]
+offset_right = 1152.0
+offset_bottom = 650.0
+texture = ExtResource("1_rxg83")
+expand_mode = 1
+
+[node name="Frigideira" type="Area2D" parent="." unique_id=1513975838]
+position = Vector2(410, 300)
+
+[node name="PointLight2D" type="PointLight2D" parent="Frigideira" unique_id=1640025097]
+position = Vector2(43, -51)
+scale = Vector2(9.070313, 9.093275)
+color = Color(1, 0.17254902, 0, 1)
+energy = 0.0
+texture = SubResource("GradientTexture2D_1f5q4")
+
+[node name="Sprite2D" type="Sprite2D" parent="Frigideira" unique_id=266672247]
+z_index = 1
+material = SubResource("CanvasItemMaterial_75iwt")
+scale = Vector2(0.93408203, 0.93408203)
+texture = ExtResource("2_1r6t2")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Frigideira" unique_id=2080999838]
+visible = false
+position = Vector2(51, -50)
+shape = SubResource("CircleShape2D_0xqmf")
+
+[node name="Ingredientes" type="Node2D" parent="Frigideira" unique_id=1476200885]
+z_index = 2
+
+[node name="PainelReceita" type="Node2D" parent="." unique_id=1693130649]
+
+[node name="Sprite2D" type="Sprite2D" parent="PainelReceita" unique_id=1501841731]
+
+[node name="ReceitaLabel" type="Label" parent="PainelReceita" unique_id=691844320]
+offset_left = 843.0
+offset_top = 337.0
+offset_right = 1109.0
+offset_bottom = 622.0
+theme_override_colors/font_color = Color(0.41960785, 0.25490198, 0.19607843, 1)
+theme_override_fonts/font = ExtResource("7_301ti")
+theme_override_font_sizes/font_size = 14
+text = "Receita: Manteiga de Erva de Gato
+
+
+4 blocos de manteiga
+
+
+2 flores de erva de gato
+
+
+4 colheres de açucar
+"
+autowrap_mode = 2
+
+[node name="PainelIngredientes" type="Node2D" parent="." unique_id=750915859]
+
+[node name="Manteiga" type="Area2D" parent="PainelIngredientes" unique_id=1228364385]
+
+[node name="Sprite2D" type="Sprite2D" parent="PainelIngredientes/Manteiga" unique_id=1315217167]
+position = Vector2(1044, 180)
+scale = Vector2(0.12011722, 0.12011722)
+texture = ExtResource("4_iuyeg")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="PainelIngredientes/Manteiga" unique_id=1040240725]
+position = Vector2(1047, 186)
+shape = SubResource("CircleShape2D_1f5q4")
+
+[node name="ErvaDeGato" type="Area2D" parent="PainelIngredientes" unique_id=1720193343]
+
+[node name="Sprite2D" type="Sprite2D" parent="PainelIngredientes/ErvaDeGato" unique_id=1922193749]
+position = Vector2(962, 182)
+texture = ExtResource("4_v1oou")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="PainelIngredientes/ErvaDeGato" unique_id=1902849770]
+position = Vector2(962, 185)
+shape = SubResource("CircleShape2D_iuyeg")
+
+[node name="Acucar" type="Area2D" parent="PainelIngredientes" unique_id=158304172]
+
+[node name="Sprite2D" type="Sprite2D" parent="PainelIngredientes/Acucar" unique_id=46368788]
+position = Vector2(879, 178)
+scale = Vector2(0.13476563, 0.13476563)
+texture = ExtResource("6_75iwt")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="PainelIngredientes/Acucar" unique_id=748263356]
+position = Vector2(877.5, 177)
+shape = SubResource("RectangleShape2D_duefp")
+
+[node name="BotaoX" type="Area2D" parent="." unique_id=123916739]
+
+[node name="Sprite2D" type="Sprite2D" parent="BotaoX" unique_id=140876508]
+position = Vector2(1088, 318)
+scale = Vector2(1.9166678, 1.9166678)
+texture = ExtResource("8_75iwt")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="BotaoX" unique_id=928820586]
+position = Vector2(1086.5, 318)
+shape = SubResource("RectangleShape2D_1f5q4")
+
+[node name="Espatula" type="Area2D" parent="." unique_id=56023357]
+z_index = 2
+position = Vector2(740, 367)
+script = ExtResource("3_0xqmf")
+
+[node name="Sprite2D" type="Sprite2D" parent="Espatula" unique_id=1563105419]
+rotation = -0.7853982
+scale = Vector2(0.59765625, 0.59765625)
+texture = ExtResource("4_mc383")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Espatula" unique_id=514278315]
+position = Vector2(0.5, 75.25)
+shape = SubResource("RectangleShape2D_eb12q")
+
+[node name="CollisionShape2D2" type="CollisionShape2D" parent="Espatula" unique_id=1105132514]
+position = Vector2(0, -123.5)
+shape = SubResource("RectangleShape2D_v1oou")

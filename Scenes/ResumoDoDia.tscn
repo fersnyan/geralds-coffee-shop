@@ -1,0 +1,79 @@
+[gd_scene format=3 uid="uid://ducwfunqu6clg"]
+
+[ext_resource type="Script" uid="uid://d3m287s3i3x1d" path="res://Scripts/ResumoDoDia.gd" id="1_clv7r"]
+[ext_resource type="Texture2D" uid="uid://xenj80x2akiy" path="res://Assets/BGMenu.png" id="2_y4eci"]
+
+[node name="ResumoDoDia" type="Control" unique_id=851720652]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+script = ExtResource("1_clv7r")
+
+[node name="Background" type="TextureRect" parent="." unique_id=1843413402]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_right = 1111.0
+offset_bottom = 607.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("2_y4eci")
+expand_mode = 1
+
+[node name="TitleLabel" type="Label" parent="." unique_id=495269757]
+layout_mode = 0
+offset_left = 391.0
+offset_top = 109.0
+offset_right = 774.0
+offset_bottom = 164.0
+text = "finalizado"
+
+[node name="MoneyLabel" type="Label" parent="." unique_id=1695260393]
+layout_mode = 0
+offset_left = 385.0
+offset_top = 170.0
+offset_right = 715.0
+offset_bottom = 193.0
+text = "dinheiro"
+
+[node name="GoalLabel" type="Label" parent="." unique_id=1464802613]
+layout_mode = 0
+offset_left = 390.0
+offset_top = 253.0
+offset_right = 596.0
+offset_bottom = 319.0
+text = "goal"
+
+[node name="CustomersLabel" type="Label" parent="." unique_id=489335588]
+layout_mode = 0
+offset_left = 386.0
+offset_top = 208.0
+offset_right = 642.0
+offset_bottom = 238.0
+text = "customer"
+
+[node name="ResultLabel" type="Label" parent="." unique_id=1857486644]
+layout_mode = 0
+offset_left = 448.0
+offset_top = 403.0
+offset_right = 732.0
+offset_bottom = 426.0
+text = "result"
+
+[node name="NextButton" type="Button" parent="." unique_id=1562229131]
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = 435.0
+offset_top = 398.0
+offset_right = 689.0
+offset_bottom = 475.0
+grow_horizontal = 2
+grow_vertical = 0
+
+[connection signal="pressed" from="NextButton" to="." method="_on_next_button_pressed"]

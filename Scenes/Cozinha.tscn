@@ -1,0 +1,284 @@
+[gd_scene format=3 uid="uid://con315tjfa5m"]
+
+[ext_resource type="Script" uid="uid://cmpouua3k6g8t" path="res://Scripts/SetaVoltar.gd" id="1_hl3xp"]
+[ext_resource type="Texture2D" uid="uid://ci4ltdkgtaqc5" path="res://Assets/Cozinha.png" id="2_y1a4r"]
+[ext_resource type="Texture2D" uid="uid://dxd74lfxvshlr" path="res://Assets/UI/Seta.png" id="3_e2eit"]
+[ext_resource type="Script" uid="uid://c1aebs4yw1i4r" path="res://Fogao.gd" id="4_48lo5"]
+[ext_resource type="Texture2D" uid="uid://bqcq0gqvtea5w" path="res://Assets/Maquinas/Fogao.png" id="5_g5quh"]
+[ext_resource type="Script" uid="uid://bvelqtu7x7j6" path="res://Scripts/Cafeteira_italiana.gd" id="6_bfvmw"]
+[ext_resource type="Texture2D" uid="uid://dwy4mblx0ocbn" path="res://Assets/Maquinas/CafeteiraItaliana.png" id="7_k3hp6"]
+[ext_resource type="AudioStream" uid="uid://bwxs6qtrol36p" path="res://Assets/cartoon-music-soundtrack-ui-bell-cute-twinkle-512981.mp3" id="8_jkwx5"]
+[ext_resource type="Script" uid="uid://bc6h81e0r4gpl" path="res://Scripts/Chaleira.gd" id="9_k72it"]
+[ext_resource type="Texture2D" uid="uid://cx35gccbovlir" path="res://Assets/Maquinas/kettle.png" id="10_dko6b"]
+[ext_resource type="Script" uid="uid://e8gcb06717xg" path="res://Scripts/Cookie.gd" id="11_61lns"]
+[ext_resource type="Texture2D" uid="uid://dv0v88fvi0ha3" path="res://Assets/UI/Comida/icone_cookie.png" id="12_igngv"]
+[ext_resource type="AudioStream" uid="uid://dmt8on4h2u2t7" path="res://Assets/Audio/LixeiraSom.mp3" id="13_a31ev"]
+[ext_resource type="Script" uid="uid://bbubuxxmohukf" path="res://Scripts/ErvaDeGato.gd" id="14_2435v"]
+[ext_resource type="Texture2D" uid="uid://h3u5hovnomut" path="res://Assets/UI/Comida/icone_ervadegato.png" id="15_ktph1"]
+[ext_resource type="Script" uid="uid://so5k2gbqooym" path="res://Scripts/Lixeira.gd" id="16_smvtr"]
+[ext_resource type="Texture2D" uid="uid://c3m6n0lartgau" path="res://Assets/Maquinas/Lixeira.png" id="17_fhvrm"]
+[ext_resource type="Script" uid="uid://cbb2q0qi3250d" path="res://Scripts/canvas_layer.gd" id="18_o7pb0"]
+[ext_resource type="Texture2D" uid="uid://bj0nyu1jeh0ni" path="res://Assets/UI/real-brasileiro.png" id="19_r7wgi"]
+[ext_resource type="FontFile" uid="uid://bf3sfl8mkwmq7" path="res://Shader/PixelifySans-VariableFont_wght.ttf" id="20_kk8o7"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_23njh"]
+radius = 25.0
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_i1kp2"]
+size = Vector2(117, 136)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_nlxo3"]
+size = Vector2(66, 77)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_hajuf"]
+size = Vector2(62, 68.5)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_23ons"]
+size = Vector2(46, 48)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_531hh"]
+size = Vector2(40.5, 57)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_yycgm"]
+size = Vector2(69, 127)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_8dlgh"]
+bg_color = Color(0.98039216, 0.8980392, 0.6862745, 1)
+corner_radius_top_left = 15
+corner_radius_top_right = 15
+corner_radius_bottom_right = 15
+corner_radius_bottom_left = 15
+
+[node name="Cozinha" type="Node2D" unique_id=951205842]
+
+[node name="Background" type="TextureRect" parent="." unique_id=1934223018]
+offset_right = 1152.0
+offset_bottom = 650.0
+texture = ExtResource("2_y1a4r")
+expand_mode = 1
+
+[node name="SetaVoltar" type="Area2D" parent="." unique_id=1875745725]
+position = Vector2(86, 367)
+script = ExtResource("1_hl3xp")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="SetaVoltar" unique_id=1907798696]
+position = Vector2(-25.5, 17.489471)
+shape = SubResource("CircleShape2D_23njh")
+
+[node name="Sprite2D" type="Sprite2D" parent="SetaVoltar" unique_id=2001554049]
+position = Vector2(-25.505264, 17.494751)
+rotation = 3.1415925
+scale = Vector2(0.36710525, 0.36710525)
+texture = ExtResource("3_e2eit")
+
+[node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="SetaVoltar" unique_id=1221211988]
+stream = ExtResource("8_jkwx5")
+
+[node name="Fogao" type="Area2D" parent="." unique_id=777364624]
+script = ExtResource("4_48lo5")
+
+[node name="Sprite2D" type="Sprite2D" parent="Fogao" unique_id=954355247]
+position = Vector2(509.25, 471.75003)
+scale = Vector2(0.26464844, 0.26464844)
+texture = ExtResource("5_g5quh")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Fogao" unique_id=627006583]
+position = Vector2(509.5, 472)
+shape = SubResource("RectangleShape2D_i1kp2")
+
+[node name="CafeteiraItaliana" type="Area2D" parent="." unique_id=1977293942]
+position = Vector2(-231, -14)
+script = ExtResource("6_bfvmw")
+
+[node name="Sprite2D" type="Sprite2D" parent="CafeteiraItaliana" unique_id=57990472]
+position = Vector2(391, 404)
+scale = Vector2(0.14843756, 0.14843756)
+texture = ExtResource("7_k3hp6")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="CafeteiraItaliana" unique_id=833084369]
+position = Vector2(387, 402.5)
+shape = SubResource("RectangleShape2D_nlxo3")
+
+[node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="CafeteiraItaliana" unique_id=910680322]
+stream = ExtResource("8_jkwx5")
+
+[node name="Chaleira" type="Area2D" parent="." unique_id=1005724926]
+position = Vector2(-336, -5)
+script = ExtResource("9_k72it")
+
+[node name="Sprite2D" type="Sprite2D" parent="Chaleira" unique_id=1522350933]
+position = Vector2(655.625, 395.375)
+scale = Vector2(0.5996095, 0.5996095)
+texture = ExtResource("10_dko6b")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Chaleira" unique_id=858904603]
+position = Vector2(658, 395.25)
+shape = SubResource("RectangleShape2D_hajuf")
+
+[node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="Chaleira" unique_id=1367825007]
+stream = ExtResource("8_jkwx5")
+
+[node name="Cookie" type="Area2D" parent="." unique_id=352465262]
+position = Vector2(154, -44)
+script = ExtResource("11_61lns")
+
+[node name="Sprite2D" type="Sprite2D" parent="Cookie" unique_id=253515860]
+position = Vector2(591.75, 418.24997)
+scale = Vector2(0.757813, 0.757813)
+texture = ExtResource("12_igngv")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Cookie" unique_id=1377075169]
+position = Vector2(591, 416)
+shape = SubResource("RectangleShape2D_23ons")
+
+[node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="Cookie" unique_id=1243781021]
+stream = ExtResource("13_a31ev")
+
+[node name="ErvaDeGato" type="Area2D" parent="." unique_id=818392622]
+position = Vector2(-26, -19)
+script = ExtResource("14_2435v")
+
+[node name="Sprite2D" type="Sprite2D" parent="ErvaDeGato" unique_id=1191270396]
+position = Vector2(823.25, 389.74994)
+scale = Vector2(0.80468833, 0.80468833)
+texture = ExtResource("15_ktph1")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="ErvaDeGato" unique_id=1174906865]
+position = Vector2(824.75, 387.5)
+shape = SubResource("RectangleShape2D_531hh")
+
+[node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="ErvaDeGato" unique_id=1367250505]
+stream = ExtResource("8_jkwx5")
+
+[node name="Lixeira" type="Area2D" parent="." unique_id=966603031]
+position = Vector2(-813, -11)
+script = ExtResource("16_smvtr")
+
+[node name="Sprite2D" type="Sprite2D" parent="Lixeira" unique_id=1086410465]
+position = Vector2(874, 500.00003)
+scale = Vector2(0.23828119, 0.23828119)
+texture = ExtResource("17_fhvrm")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Lixeira" unique_id=116648906]
+position = Vector2(876.5, 497.5)
+shape = SubResource("RectangleShape2D_yycgm")
+
+[node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="Lixeira" unique_id=1639349933]
+stream = ExtResource("13_a31ev")
+volume_db = 10.0
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=1305946086]
+script = ExtResource("18_o7pb0")
+
+[node name="MoneyPanel" type="Panel" parent="CanvasLayer" unique_id=1924274516]
+offset_left = 41.0
+offset_top = 30.0
+offset_right = 210.0
+offset_bottom = 77.0
+theme_override_styles/panel = SubResource("StyleBoxFlat_8dlgh")
+
+[node name="MoneyIcon" type="TextureRect" parent="CanvasLayer/MoneyPanel" unique_id=947950009]
+layout_mode = 1
+offset_left = 11.0
+offset_top = -2.0
+offset_right = 58.0
+offset_bottom = 46.27027
+texture = ExtResource("19_r7wgi")
+expand_mode = 1
+
+[node name="MoneyLabel" type="Label" parent="CanvasLayer/MoneyPanel" unique_id=471227605]
+layout_mode = 0
+offset_left = 66.0
+offset_top = 8.0
+offset_right = 159.0
+offset_bottom = 40.0
+theme_override_colors/font_color = Color(0.32941177, 0.19607843, 0.13725491, 1)
+theme_override_fonts/font = ExtResource("20_kk8o7")
+theme_override_font_sizes/font_size = 23
+text = "R$ 0"
+
+[node name="TrayPanel" type="Control" parent="CanvasLayer" unique_id=1777820554]
+layout_mode = 3
+anchors_preset = 0
+offset_left = 240.0
+offset_top = 35.0
+offset_right = 469.59998
+offset_bottom = 98.0
+
+[node name="TraySlots" type="HBoxContainer" parent="CanvasLayer/TrayPanel" unique_id=74830175]
+layout_mode = 0
+offset_left = 18.0
+offset_top = 28.0
+offset_right = 241.48485
+offset_bottom = 78.0
+
+[node name="Slot0" type="TextureRect" parent="CanvasLayer/TrayPanel/TraySlots" unique_id=1950757078]
+custom_minimum_size = Vector2(63, 50)
+layout_mode = 2
+
+[node name="Slot1" type="TextureRect" parent="CanvasLayer/TrayPanel/TraySlots" unique_id=499133591]
+custom_minimum_size = Vector2(63, 50)
+layout_mode = 2
+
+[node name="Slot2" type="TextureRect" parent="CanvasLayer/TrayPanel/TraySlots" unique_id=619800969]
+custom_minimum_size = Vector2(63, 50)
+layout_mode = 2
+
+[node name="TimePanel" type="Panel" parent="CanvasLayer" unique_id=738985235]
+offset_left = 42.0
+offset_top = 136.0
+offset_right = 211.0
+offset_bottom = 183.0
+theme_override_styles/panel = SubResource("StyleBoxFlat_8dlgh")
+
+[node name="TimerLabel" type="Label" parent="CanvasLayer/TimePanel" unique_id=992259379]
+layout_mode = 0
+offset_left = 39.0
+offset_top = 8.0
+offset_right = 132.0
+offset_bottom = 40.0
+theme_override_colors/font_color = Color(0.32941177, 0.19607843, 0.13725491, 1)
+theme_override_fonts/font = ExtResource("20_kk8o7")
+theme_override_font_sizes/font_size = 23
+text = "R$ 0"
+
+[node name="DailyPanel" type="Panel" parent="CanvasLayer" unique_id=1867780952]
+offset_left = 40.0
+offset_top = 83.0
+offset_right = 209.0
+offset_bottom = 130.0
+theme_override_styles/panel = SubResource("StyleBoxFlat_8dlgh")
+
+[node name="DailyLabel" type="Label" parent="CanvasLayer/DailyPanel" unique_id=15391599]
+layout_mode = 0
+offset_left = 28.0
+offset_top = 8.0
+offset_right = 121.0
+offset_bottom = 40.0
+theme_override_colors/font_color = Color(0.32941177, 0.19607843, 0.13725491, 1)
+theme_override_fonts/font = ExtResource("20_kk8o7")
+theme_override_font_sizes/font_size = 23
+text = "R$ 0"
+
+[node name="Tooltip" type="PanelContainer" parent="CanvasLayer" unique_id=531704760]
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="TooltipLabel" type="Label" parent="CanvasLayer/Tooltip" unique_id=1311377260]
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+
+[connection signal="mouse_entered" from="SetaVoltar" to="SetaVoltar" method="_on_mouse_entered"]
+[connection signal="mouse_exited" from="SetaVoltar" to="SetaVoltar" method="_on_mouse_exited"]
+[connection signal="mouse_entered" from="Fogao" to="Fogao" method="_on_mouse_entered"]
+[connection signal="mouse_exited" from="Fogao" to="Fogao" method="_on_mouse_exited"]
+[connection signal="mouse_entered" from="CafeteiraItaliana" to="CafeteiraItaliana" method="_on_mouse_entered"]
+[connection signal="mouse_exited" from="CafeteiraItaliana" to="CafeteiraItaliana" method="_on_mouse_exited"]
+[connection signal="mouse_entered" from="Chaleira" to="Chaleira" method="_on_mouse_entered"]
+[connection signal="mouse_exited" from="Chaleira" to="Chaleira" method="_on_mouse_exited"]
+[connection signal="mouse_entered" from="Cookie" to="Cookie" method="_on_mouse_entered"]
+[connection signal="mouse_exited" from="Cookie" to="Cookie" method="_on_mouse_exited"]
+[connection signal="mouse_entered" from="ErvaDeGato" to="ErvaDeGato" method="_on_mouse_entered"]
+[connection signal="mouse_exited" from="ErvaDeGato" to="ErvaDeGato" method="_on_mouse_exited"]
+[connection signal="mouse_entered" from="Lixeira" to="Lixeira" method="_on_mouse_entered"]
+[connection signal="mouse_exited" from="Lixeira" to="Lixeira" method="_on_mouse_exited"]

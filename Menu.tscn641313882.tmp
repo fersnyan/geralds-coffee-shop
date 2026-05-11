@@ -1,0 +1,59 @@
+[gd_scene format=3 uid="uid://cp7x8dtke4ftp"]
+
+[ext_resource type="Script" uid="uid://c7k3n2k0hbgnb" path="res://Scripts/Menu.gd" id="1_5yleq"]
+[ext_resource type="Texture2D" uid="uid://bhxt32fl7e6oy" path="res://Assets/BG-Menu-Temporario.png" id="2_ylpcl"]
+[ext_resource type="AudioStream" uid="uid://bwxs6qtrol36p" path="res://Assets/cartoon-music-soundtrack-ui-bell-cute-twinkle-512981.mp3" id="3_ylpcl"]
+
+[node name="Menu" type="Control" unique_id=4141294]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_5yleq")
+
+[node name="BG" type="TextureRect" parent="." unique_id=1438864459]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("2_ylpcl")
+expand_mode = 1
+
+[node name="Play" type="Button" parent="." unique_id=1750916728]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.5
+anchor_top = 0.892
+anchor_right = 0.5
+anchor_bottom = 0.892
+offset_left = -79.0
+offset_top = -82.01599
+offset_right = 79.0
+offset_bottom = -41.01599
+grow_horizontal = 2
+grow_vertical = 0
+flat = true
+
+[node name="sfx_Play" type="AudioStreamPlayer" parent="Play" unique_id=1938235513]
+stream = ExtResource("3_ylpcl")
+volume_db = -5.0
+
+[node name="Title" type="TextureRect" parent="." unique_id=1689302926]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -250.0
+offset_top = -267.0
+offset_right = 253.0
+offset_bottom = 92.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[connection signal="pressed" from="Play" to="." method="_on_play_pressed"]
