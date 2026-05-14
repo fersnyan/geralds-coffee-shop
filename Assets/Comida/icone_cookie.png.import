@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://dv0v88fvi0ha3"
-path="res://.godot/imported/icone_cookie.png-1108a0c6a4d77adee269ebe935e79fd2.ctex"
+path="res://.godot/imported/icone_cookie.png-bed1c91a06773213fd91c146afdbd494.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Assets/UI/Comida/icone_cookie.png"
-dest_files=["res://.godot/imported/icone_cookie.png-1108a0c6a4d77adee269ebe935e79fd2.ctex"]
+source_file="res://Assets/Comida/icone_cookie.png"
+dest_files=["res://.godot/imported/icone_cookie.png-bed1c91a06773213fd91c146afdbd494.ctex"]
 
 [params]
 

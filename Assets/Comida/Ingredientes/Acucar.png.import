@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://cvgojjtq35qx0"
-path="res://.godot/imported/icone_cafeitaliano.png-b9ad446ac64c9d6942856b2bfb525cd8.ctex"
+uid="uid://dyvf3p5kbaupu"
+path="res://.godot/imported/Acucar.png-96c9be8633b6ba0e62829da37b35c21c.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Assets/UI/Comida/icone_cafeitaliano.png"
-dest_files=["res://.godot/imported/icone_cafeitaliano.png-b9ad446ac64c9d6942856b2bfb525cd8.ctex"]
+source_file="res://Assets/Comida/Ingredientes/Acucar.png"
+dest_files=["res://.godot/imported/Acucar.png-96c9be8633b6ba0e62829da37b35c21c.ctex"]
 
 [params]
 

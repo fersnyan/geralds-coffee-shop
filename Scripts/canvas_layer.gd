@@ -36,12 +36,20 @@ func update_timer():
 	$TimePanel/TimerLabel.text = "%d:%02d" % [minutes, seconds]
 
 func update_tray():
-	var slots = [$TrayPanel/TraySlots/Slot0, $TrayPanel/TraySlots/Slot1, $TrayPanel/TraySlots/Slot2]
+	var tray_slots = $TrayPanel/TraySlots
+	while tray_slots.get_child_count() < Global.get_tray_capacity():
+		var slot = TextureRect.new()
+		slot.name = "Slot" + str(tray_slots.get_child_count())
+		slot.custom_minimum_size = Vector2(63, 50)
+		tray_slots.add_child(slot)
+	var slots = tray_slots.get_children()
 	for i in slots.size():
+		slots[i].visible = i < Global.get_tray_capacity()
 		if i < Global.tray.size():
 			slots[i].texture = load(Global.ICONS[Global.tray[i]])
 		else:
 			slots[i].texture = null
 
 func end_day():
+	Global.day_started = false
 	get_tree().change_scene_to_file("res://Scenes/ResumoDoDia.tscn")

@@ -38,7 +38,7 @@ func restore_queue():
 		c.restore_from_data(data)
 		used_sprites.append(data["sprite_index"])
 		queue.append(c)
-	update_positions()
+	update_positions(false)
 	await get_tree().create_timer(10.0).timeout
 	spawn_customer()
 
@@ -66,20 +66,24 @@ func spawn_customer():
 	if queue.is_empty():
 		c.set_as_front()
 	queue.append(c)
-	update_positions()
+	update_positions(true)
 	await get_tree().create_timer(5.0).timeout
 	spawn_customer()
 
-func update_positions():
+func update_positions(animated: bool = true):
 	for i in queue.size():
-		queue[i].position = QUEUE_POSITIONS[i]
+		if animated:
+			var tween = create_tween()
+			tween.tween_property(queue[i], "position", QUEUE_POSITIONS[i], 0.25).set_trans(Tween.TRANS_SINE)
+		else:
+			queue[i].position = QUEUE_POSITIONS[i]
 
 func customer_served():
 	queue.remove_at(0)
-	update_positions()
+	update_positions(true)
 	if queue.size() > 0:
 		queue[0].set_as_front()
-	await get_tree().create_timer(5.0).timeout
+	await get_tree().create_timer(2.0).timeout
 	spawn_customer()
 
 func get_front_customer():

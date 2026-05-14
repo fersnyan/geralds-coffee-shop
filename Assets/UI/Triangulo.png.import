@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://bc3ym2fdw0b6w"
-path="res://.godot/imported/icone_espresso.png-cab66a7d1edeef16f4f7ec2d96316148.ctex"
+uid="uid://p03j0rfivey"
+path="res://.godot/imported/Triangulo.png-93b54eb32d91fd99b146e9e46ebb0505.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Assets/UI/Comida/icone_espresso.png"
-dest_files=["res://.godot/imported/icone_espresso.png-cab66a7d1edeef16f4f7ec2d96316148.ctex"]
+source_file="res://Assets/UI/Triangulo.png"
+dest_files=["res://.godot/imported/Triangulo.png-93b54eb32d91fd99b146e9e46ebb0505.ctex"]
 
 [params]
 

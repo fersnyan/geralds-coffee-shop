@@ -1,8 +1,8 @@
 [gd_scene format=3 uid="uid://cp7x8dtke4ftp"]
 
 [ext_resource type="Script" uid="uid://c7k3n2k0hbgnb" path="res://Scripts/Menu.gd" id="1_5yleq"]
-[ext_resource type="Texture2D" uid="uid://c8t8qfewp4g1i" path="res://Assets/MenuInicial.png" id="2_ylpcl"]
-[ext_resource type="AudioStream" uid="uid://bwxs6qtrol36p" path="res://Assets/cartoon-music-soundtrack-ui-bell-cute-twinkle-512981.mp3" id="3_ylpcl"]
+[ext_resource type="Texture2D" uid="uid://c8t8qfewp4g1i" path="res://Assets/Background/MenuInicial.png" id="2_ylpcl"]
+[ext_resource type="AudioStream" uid="uid://bwxs6qtrol36p" path="res://Assets/Audio/cartoon-music-soundtrack-ui-bell-cute-twinkle-512981.mp3" id="3_ylpcl"]
 
 [node name="Menu" type="Control" unique_id=4141294]
 layout_mode = 3

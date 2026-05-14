@@ -18,10 +18,17 @@ func _on_next_button_pressed():
 		Global.day += 1
 		Global.customers_served = 0
 		Global.daily_earnings = 0
+		Global.tray = []
+		Global.current_order = []
+		Global.queue_data = []
+		Global.day_started = false
 		get_tree().change_scene_to_file("res://Scenes/Shop.tscn")
 	else:
 		Global.customers_served = 0
 		Global.daily_earnings = 0
 		Global.money = 0
-		Global.time_left = Global.get_day_duration()
+		Global.tray = []
+		Global.current_order = []
+		Global.queue_data = []
+		Global.day_started = false
 		get_tree().change_scene_to_file("res://Scenes/Loja.tscn")

@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://h3u5hovnomut"
-path="res://.godot/imported/icone_ervadegato.png-90db7e49ca58bb9bde0404098cef58f1.ctex"
+uid="uid://boy7jkv68qmcd"
+path="res://.godot/imported/background-cozinha.png-ee994341e7cfe577f870a23a1b3e736e.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Assets/UI/Comida/icone_ervadegato.png"
-dest_files=["res://.godot/imported/icone_ervadegato.png-90db7e49ca58bb9bde0404098cef58f1.ctex"]
+source_file="res://Assets/Background/background-cozinha.png"
+dest_files=["res://.godot/imported/background-cozinha.png-ee994341e7cfe577f870a23a1b3e736e.ctex"]
 
 [params]
 

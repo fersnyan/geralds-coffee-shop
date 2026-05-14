@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://ci4ltdkgtaqc5"
-path="res://.godot/imported/Cozinha.png-e27c0918c4c181c68fafadfb3f5ca958.ctex"
+uid="uid://qqepyic6vlx"
+path="res://.godot/imported/ManteigaCubo.png-92f7850c598456cdb5277bd910dff864.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Assets/Cozinha.png"
-dest_files=["res://.godot/imported/Cozinha.png-e27c0918c4c181c68fafadfb3f5ca958.ctex"]
+source_file="res://Assets/Comida/Ingredientes/ManteigaCubo.png"
+dest_files=["res://.godot/imported/ManteigaCubo.png-92f7850c598456cdb5277bd910dff864.ctex"]
 
 [params]
 

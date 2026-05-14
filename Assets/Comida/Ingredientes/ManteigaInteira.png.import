@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://3k1yobvui2pw"
-path="res://.godot/imported/BGShop.png-bc405a6ae3f19dbddbaa4a1d12e6d6ad.ctex"
+uid="uid://bm3uw2vanhhsj"
+path="res://.godot/imported/ManteigaInteira.png-571c9b70c228fa4a137d5f6513576e49.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Assets/BGShop.png"
-dest_files=["res://.godot/imported/BGShop.png-bc405a6ae3f19dbddbaa4a1d12e6d6ad.ctex"]
+source_file="res://Assets/Comida/Ingredientes/ManteigaInteira.png"
+dest_files=["res://.godot/imported/ManteigaInteira.png-571c9b70c228fa4a137d5f6513576e49.ctex"]
 
 [params]
 

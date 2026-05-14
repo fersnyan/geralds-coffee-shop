@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://ducwfunqu6clg"]
 
 [ext_resource type="Script" uid="uid://d3m287s3i3x1d" path="res://Scripts/ResumoDoDia.gd" id="1_clv7r"]
-[ext_resource type="Texture2D" uid="uid://xenj80x2akiy" path="res://Assets/BGMenu.png" id="2_y4eci"]
+[ext_resource type="Texture2D" uid="uid://xenj80x2akiy" path="res://Assets/Background/BGMenu.png" id="2_y4eci"]
 
 [node name="ResumoDoDia" type="Control" unique_id=851720652]
 layout_mode = 3
@@ -24,42 +24,47 @@ expand_mode = 1
 
 [node name="TitleLabel" type="Label" parent="." unique_id=495269757]
 layout_mode = 0
-offset_left = 391.0
+offset_left = 326.0
 offset_top = 109.0
-offset_right = 774.0
+offset_right = 826.0
 offset_bottom = 164.0
+horizontal_alignment = 1
 text = "finalizado"
 
 [node name="MoneyLabel" type="Label" parent="." unique_id=1695260393]
 layout_mode = 0
-offset_left = 385.0
+offset_left = 326.0
 offset_top = 170.0
-offset_right = 715.0
+offset_right = 826.0
 offset_bottom = 193.0
+horizontal_alignment = 1
 text = "dinheiro"
 
 [node name="GoalLabel" type="Label" parent="." unique_id=1464802613]
 layout_mode = 0
-offset_left = 390.0
+offset_left = 326.0
 offset_top = 253.0
-offset_right = 596.0
+offset_right = 826.0
 offset_bottom = 319.0
+horizontal_alignment = 1
 text = "goal"
 
 [node name="CustomersLabel" type="Label" parent="." unique_id=489335588]
 layout_mode = 0
-offset_left = 386.0
+offset_left = 326.0
 offset_top = 208.0
-offset_right = 642.0
+offset_right = 826.0
 offset_bottom = 238.0
+horizontal_alignment = 1
 text = "customer"
 
 [node name="ResultLabel" type="Label" parent="." unique_id=1857486644]
 layout_mode = 0
-offset_left = 448.0
-offset_top = 403.0
-offset_right = 732.0
-offset_bottom = 426.0
+offset_left = 326.0
+offset_top = 342.0
+offset_right = 826.0
+offset_bottom = 365.0
+horizontal_alignment = 1
 text = "result"
 
 [node name="NextButton" type="Button" parent="." unique_id=1562229131]

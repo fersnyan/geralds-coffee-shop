@@ -1,24 +1,39 @@
 extends Area2D
 
+const HOVER_SHADER = preload("res://Shader/ShaderContorno.gdshader")
+
+var original_scale: Vector2
+var outline_material: ShaderMaterial
+
+func _ready():
+	original_scale = $Sprite2D.scale
+	outline_material = create_outline_material()
+
+func create_outline_material() -> ShaderMaterial:
+	var material = ShaderMaterial.new()
+	material.shader = HOVER_SHADER
+	material.set_shader_parameter("outline_width", 2.0)
+	material.set_shader_parameter("outline_color", Color.WHITE)
+	return material
+
 func _input_event(_viewport, event, _shape):
 	if event is InputEventMouseButton and event.pressed:
 		if "bolo_morango" not in Global.tray:
-			Global.tray.append("bolo_morango")
+			if not Global.add_to_tray("bolo_morango"):
+				print("Bandeja cheia!")
+				return
 			get_tree().get_root().get_node("Loja/CanvasLayer").update_tray()
 			$AudioStreamPlayer2D.play()
 			print("Bandeja: ", Global.tray)
 		else:
-			print("Bolo já está na bandeja!")
-
-var original_scale: Vector2
-
-func _ready():
-	original_scale = $Sprite2D.scale  # salva o tamanho atual
+			print("Bolo ja esta na bandeja!")
 
 func _on_mouse_entered():
+	$Sprite2D.material = outline_material
 	var tween = create_tween()
 	tween.tween_property($Sprite2D, "scale", original_scale * 1.1, 0.1)
 
 func _on_mouse_exited():
+	$Sprite2D.material = null
 	var tween = create_tween()
 	tween.tween_property($Sprite2D, "scale", original_scale, 0.1)

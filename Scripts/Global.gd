@@ -10,6 +10,8 @@ var time_left: float = 60.0
 var daily_goal: int = 80
 var customers_served: int = 0
 var plant_thirst: float = 0.0
+var plant_last_watered_day: int = 1
+var plant_last_pruned_day: int = -2
 var customers_since_clean: int = 0
 var broom_selected: bool = false
 var music_player: AudioStreamPlayer
@@ -19,7 +21,12 @@ var front_customer_order: Array = []
 var queue_data: Array = []
 # formato: [{ "sprite_index": int, "order": Array, "patience": float, "waiting_for_delivery": bool }]
 
+var stock: Dictionary = {
+	"erva_de_gato": 0,
+}
+
 var upgrades: Dictionary = {
+	"bandeja_extra": false,
 	"clientes_pacientes": false,
 	"receita_cookie": false,
 	"receita_erva_de_gato": false,
@@ -35,12 +42,12 @@ const PRICES = {
 }
 
 const ICONS = {
-	"espresso": "res://Assets/UI/Comida/icone_espresso.png",
-	"cafe_italiano": "res://Assets/UI/Comida/icone_cafeitaliano.png",
-	"cha_ervas": "res://Assets/UI/Comida/icone_chaervas.png",
-	"bolo_morango": "res://Assets/UI/Comida/icone_bolomorango.png",
-	"cookie": "res://Assets/UI/Comida/icone_cookie.png",
-	"erva_de_gato": "res://Assets/UI/Comida/icone_ervadegato.png",
+	"espresso": "res://Assets/Comida/icone_espresso.png",
+	"cafe_italiano": "res://Assets/Comida/icone_cafeitaliano.png",
+	"cha_ervas": "res://Assets/Comida/icone_chaervas.png",
+	"bolo_morango": "res://Assets/Comida/icone_bolomorango.png",
+	"cookie": "res://Assets/Comida/icone_cookie.png",
+	"erva_de_gato": "res://Assets/Comida/icone_ervadegato.png",
 }
 
 func _ready():
@@ -79,6 +86,17 @@ func get_day_duration() -> float:
 
 func start_day():
 	time_left = get_day_duration()
+
+func get_tray_capacity() -> int:
+	if upgrades["bandeja_extra"]:
+		return 4
+	return 3
+
+func add_to_tray(item: String) -> bool:
+	if tray.size() >= get_tray_capacity():
+		return false
+	tray.append(item)
+	return true
 
 func get_daily_goal() -> int:
 	var goal = 60 + (day - 1) * 50

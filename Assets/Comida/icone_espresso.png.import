@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://iriiuuxq3700"
-path="res://.godot/imported/GraoAcucar.png-5dceb56f865f380c9dba3ba729e96740.ctex"
+uid="uid://bc3ym2fdw0b6w"
+path="res://.godot/imported/icone_espresso.png-45c591a5393bb84a19fca2209e5219a4.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Assets/UI/Ingredientes/GraoAcucar.png"
-dest_files=["res://.godot/imported/GraoAcucar.png-5dceb56f865f380c9dba3ba729e96740.ctex"]
+source_file="res://Assets/Comida/icone_espresso.png"
+dest_files=["res://.godot/imported/icone_espresso.png-45c591a5393bb84a19fca2209e5219a4.ctex"]
 
 [params]
 

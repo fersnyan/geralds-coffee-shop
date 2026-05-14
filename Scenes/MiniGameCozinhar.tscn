@@ -1,15 +1,18 @@
 [gd_scene format=3 uid="uid://b5re4auorotb3"]
 
 [ext_resource type="Script" uid="uid://cuja5p8othlj6" path="res://Scripts/MiniGameCozinhar.gd" id="1_mc383"]
-[ext_resource type="Texture2D" uid="uid://cdsan5wn2rl5t" path="res://Assets/MiniGameCozinhar.png" id="1_rxg83"]
+[ext_resource type="Texture2D" uid="uid://cdsan5wn2rl5t" path="res://Assets/Background/MiniGameCozinhar.png" id="1_rxg83"]
 [ext_resource type="Texture2D" uid="uid://dk5xer3ifvguk" path="res://Assets/Maquinas/Frigideira.png" id="2_1r6t2"]
 [ext_resource type="Script" uid="uid://ycrauule0wp4" path="res://Scripts/Espatula.gd" id="3_0xqmf"]
-[ext_resource type="Texture2D" uid="uid://bm3uw2vanhhsj" path="res://Assets/UI/Ingredientes/ManteigaInteira.png" id="4_iuyeg"]
+[ext_resource type="Texture2D" uid="uid://bm3uw2vanhhsj" path="res://Assets/Comida/Ingredientes/ManteigaInteira.png" id="4_iuyeg"]
 [ext_resource type="Texture2D" uid="uid://b8guavf5btsml" path="res://Assets/UI/Espatulas.png" id="4_mc383"]
-[ext_resource type="Texture2D" uid="uid://h3u5hovnomut" path="res://Assets/UI/Comida/icone_ervadegato.png" id="4_v1oou"]
-[ext_resource type="Texture2D" uid="uid://dyvf3p5kbaupu" path="res://Assets/UI/Ingredientes/Acucar.png" id="6_75iwt"]
+[ext_resource type="Texture2D" uid="uid://h3u5hovnomut" path="res://Assets/Comida/icone_ervadegato.png" id="4_v1oou"]
+[ext_resource type="Texture2D" uid="uid://dyvf3p5kbaupu" path="res://Assets/Comida/Ingredientes/Acucar.png" id="6_75iwt"]
 [ext_resource type="FontFile" uid="uid://brytemm62wy8j" path="res://Assets/Fonts/PressStart2P-Regular.ttf" id="7_301ti"]
 [ext_resource type="Texture2D" uid="uid://dm8gdvw630sl5" path="res://Assets/UI/BotaoX.png" id="8_75iwt"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_0xqmf"]
+radius = 174.04597
 
 [sub_resource type="Gradient" id="Gradient_75iwt"]
 offsets = PackedFloat32Array(0, 0.98421055, 1)
@@ -23,9 +26,6 @@ fill_to = Vector2(0.36324787, 0.17521368)
 
 [sub_resource type="CanvasItemMaterial" id="CanvasItemMaterial_75iwt"]
 light_mode = 1
-
-[sub_resource type="CircleShape2D" id="CircleShape2D_0xqmf"]
-radius = 174.04597
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_1f5q4"]
 radius = 36.013885
@@ -57,6 +57,10 @@ expand_mode = 1
 [node name="Frigideira" type="Area2D" parent="." unique_id=1513975838]
 position = Vector2(410, 300)
 
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Frigideira" unique_id=2080999838]
+position = Vector2(51, -50)
+shape = SubResource("CircleShape2D_0xqmf")
+
 [node name="PointLight2D" type="PointLight2D" parent="Frigideira" unique_id=1640025097]
 position = Vector2(43, -51)
 scale = Vector2(9.070313, 9.093275)
@@ -69,11 +73,6 @@ z_index = 1
 material = SubResource("CanvasItemMaterial_75iwt")
 scale = Vector2(0.93408203, 0.93408203)
 texture = ExtResource("2_1r6t2")
-
-[node name="CollisionShape2D" type="CollisionShape2D" parent="Frigideira" unique_id=2080999838]
-visible = false
-position = Vector2(51, -50)
-shape = SubResource("CircleShape2D_0xqmf")
 
 [node name="Ingredientes" type="Node2D" parent="Frigideira" unique_id=1476200885]
 z_index = 2

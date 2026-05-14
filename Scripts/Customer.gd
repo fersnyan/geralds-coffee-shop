@@ -66,7 +66,7 @@ func _ready():
 		$Sprite2D.texture = load(SPRITES[sprite_index])
 	if is_front:
 		if waiting_for_delivery:
-			show_order_icons()
+			show_order_icons(false)
 		else:
 			$QuestionMark.show()
 		
@@ -77,17 +77,18 @@ func restore_from_data(data: Dictionary):
 	waiting_for_delivery = data["waiting_for_delivery"]
 	$Sprite2D.texture = load(SPRITES[sprite_index])
 	if waiting_for_delivery and is_front:
-		show_order_icons()
+		show_order_icons(false)
 	elif is_front:
 		$QuestionMark.show()
 func set_as_front():
 	is_front = true
 	$QuestionMark.show()
 
-func show_order_icons():
+func show_order_icons(play_sound: bool = true):
 	$QuestionMark.hide()
 	$OrderBubble.show()
-	$AtenderCliente.play()
+	if play_sound:
+		$AtenderCliente.play()
 	for item in order:
 		var icon = TextureRect.new()
 		icon.texture = load(Global.ICONS[item])
@@ -130,9 +131,14 @@ func _input_event(_viewport, event, _shape):
 			$PatienceBar.hide()
 			$Heart.show()
 			$CashSound.play()
-			await get_tree().create_timer(1.5).timeout
 			get_tree().get_root().get_node("Loja/QueueManager").free_sprite(sprite_index)
 			get_tree().get_root().get_node("Loja/QueueManager").customer_served()
+			$CollisionShape2D.disabled = true
+			z_index = 10
+			var tween = create_tween()
+			tween.parallel().tween_property(self, "position", position + Vector2(0, -28), 0.35).set_trans(Tween.TRANS_SINE)
+			tween.parallel().tween_property(self, "modulate:a", 0.0, 0.35)
+			await tween.finished
 			queue_free()
 		else:
 			print("Bandeja errada! Tem: ", Global.tray, " Precisa: ", order)

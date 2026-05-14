@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://df2kkyf2f44jl"
-path="res://.godot/imported/Loja.png-3431a49339fb16e0fd8d80bad111b647.ctex"
+uid="uid://xkcjvg3gwg8h"
+path="res://.godot/imported/icone_chaervas.png-83fd4f00dfa03157e9d113a2744be8ff.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Assets/Loja.png"
-dest_files=["res://.godot/imported/Loja.png-3431a49339fb16e0fd8d80bad111b647.ctex"]
+source_file="res://Assets/Comida/icone_chaervas.png"
+dest_files=["res://.godot/imported/icone_chaervas.png-83fd4f00dfa03157e9d113a2744be8ff.ctex"]
 
 [params]
 

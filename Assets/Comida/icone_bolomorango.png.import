@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://xenj80x2akiy"
-path="res://.godot/imported/BGMenu.png-bffee251e2565651dffa87060a4d4c92.ctex"
+uid="uid://cejhwm2hwqt5k"
+path="res://.godot/imported/icone_bolomorango.png-fb114a1f95f737f43290f1cee6da7bc7.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Assets/BGMenu.png"
-dest_files=["res://.godot/imported/BGMenu.png-bffee251e2565651dffa87060a4d4c92.ctex"]
+source_file="res://Assets/Comida/icone_bolomorango.png"
+dest_files=["res://.godot/imported/icone_bolomorango.png-fb114a1f95f737f43290f1cee6da7bc7.ctex"]
 
 [params]
 

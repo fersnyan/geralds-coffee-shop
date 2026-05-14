@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://cdsan5wn2rl5t"
-path="res://.godot/imported/MiniGameCozinhar.png-204c93a7df236bae883f046e2edf7830.ctex"
+uid="uid://bov3apadslog0"
+path="res://.godot/imported/background-loja.png-472fa195265e09576e781d7f89a3b73f.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Assets/MiniGameCozinhar.png"
-dest_files=["res://.godot/imported/MiniGameCozinhar.png-204c93a7df236bae883f046e2edf7830.ctex"]
+source_file="res://Assets/Background/background-loja.png"
+dest_files=["res://.godot/imported/background-loja.png-472fa195265e09576e781d7f89a3b73f.ctex"]
 
 [params]
 

@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://ckj3kxsy0hqf3"]
 
 [ext_resource type="Script" uid="uid://djsuqdxo2w5wb" path="res://Scripts/Shop.gd" id="1_iidq5"]
-[ext_resource type="Texture2D" uid="uid://xenj80x2akiy" path="res://Assets/BGMenu.png" id="2_iidq5"]
+[ext_resource type="Texture2D" uid="uid://xenj80x2akiy" path="res://Assets/Background/BGMenu.png" id="2_iidq5"]
 
 [node name="Shop" type="Control" unique_id=1380410404]
 layout_mode = 3
@@ -24,25 +24,27 @@ expand_mode = 1
 
 [node name="TitleLabel" type="Label" parent="." unique_id=875385664]
 layout_mode = 0
-offset_left = 425.0
+offset_left = 376.0
 offset_top = 64.0
-offset_right = 632.0
+offset_right = 776.0
 offset_bottom = 107.0
+horizontal_alignment = 1
 text = "SHOPPING"
 
 [node name="MoneyLabel" type="Label" parent="." unique_id=1800488181]
 layout_mode = 0
-offset_left = 436.0
+offset_left = 376.0
 offset_top = 119.0
-offset_right = 613.0
+offset_right = 776.0
 offset_bottom = 186.0
+horizontal_alignment = 1
 text = "money"
 
-[node name="ItemsContainer" type="HBoxContainer" parent="." unique_id=1533379783]
+[node name="ItemsContainer" type="VBoxContainer" parent="." unique_id=1533379783]
 layout_mode = 0
-offset_left = 298.0
+offset_left = 390.0
 offset_top = 199.0
-offset_right = 676.0
+offset_right = 760.0
 offset_bottom = 407.0
 alignment = 1
 

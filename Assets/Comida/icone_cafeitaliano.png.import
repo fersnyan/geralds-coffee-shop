@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://ymt8kwho1rrt"
-path="res://.godot/imported/Cenarioteste4.png-0b83e6cce67334dffa954aae5f8c121c.ctex"
+uid="uid://cvgojjtq35qx0"
+path="res://.godot/imported/icone_cafeitaliano.png-f31492cd58bc041813aa35e99bd891bd.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Assets/Cenarioteste4.png"
-dest_files=["res://.godot/imported/Cenarioteste4.png-0b83e6cce67334dffa954aae5f8c121c.ctex"]
+source_file="res://Assets/Comida/icone_cafeitaliano.png"
+dest_files=["res://.godot/imported/icone_cafeitaliano.png-f31492cd58bc041813aa35e99bd891bd.ctex"]
 
 [params]
 

@@ -10,8 +10,20 @@ func _input_event(_viewport, event, _shape):
 		get_viewport().set_input_as_handled()
 		get_tree().current_scene.get_node("QueueManager").save_queue()
 		$AudioStreamPlayer2D.play()
-		await get_tree().create_timer(0.3).timeout
+		await fade_out()
 		get_tree().change_scene_to_file("res://Scenes/Cozinha.tscn")
+
+func fade_out():
+	var layer = CanvasLayer.new()
+	var rect = ColorRect.new()
+	rect.color = Color(0, 0, 0, 0)
+	rect.set_anchors_preset(Control.PRESET_FULL_RECT)
+	rect.size = get_viewport().get_visible_rect().size
+	layer.add_child(rect)
+	get_tree().current_scene.add_child(layer)
+	var tween = create_tween()
+	tween.tween_property(rect, "color:a", 0.45, 0.18)
+	await tween.finished
 
 func _on_mouse_entered():
 	var tween = create_tween()
