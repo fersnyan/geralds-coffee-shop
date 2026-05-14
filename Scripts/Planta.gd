@@ -20,11 +20,11 @@ func _ready():
 	update_plant_texture()
 
 func create_outline_material() -> ShaderMaterial:
-	var material = ShaderMaterial.new()
-	material.shader = HOVER_SHADER
-	material.set_shader_parameter("outline_width", 2.0)
-	material.set_shader_parameter("outline_color", Color.WHITE)
-	return material
+	var shader_material = ShaderMaterial.new()
+	shader_material.shader = HOVER_SHADER
+	shader_material.set_shader_parameter("outline_width", 5.0)
+	shader_material.set_shader_parameter("outline_color", Color.WHITE)
+	return shader_material
 
 func create_action_menu():
 	action_menu = Node2D.new()

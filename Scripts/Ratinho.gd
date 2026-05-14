@@ -1,18 +1,31 @@
 extends Area2D
 
+const HOVER_SHADER = preload("res://Shader/ShaderContorno.gdshader")
+
+var original_scale: Vector2
+var outline_material: ShaderMaterial
+
+func _ready():
+	original_scale = $Sprite2D.scale
+	outline_material = create_outline_material()
+
+func create_outline_material() -> ShaderMaterial:
+	var shader_material = ShaderMaterial.new()
+	shader_material.shader = HOVER_SHADER
+	shader_material.set_shader_parameter("outline_width", 5.0)
+	shader_material.set_shader_parameter("outline_color", Color.WHITE)
+	return shader_material
+
 func _input_event(_viewport, event, _shape):
 	if event is InputEventMouseButton and event.pressed:
 		$AudioStreamPlayer2D.play()
-		
-var original_scale: Vector2
-
-func _ready():
-	original_scale = $Sprite2D.scale  # salva o tamanho atual
 
 func _on_mouse_entered():
+	$Sprite2D.material = outline_material
 	var tween = create_tween()
 	tween.tween_property($Sprite2D, "scale", original_scale * 1.1, 0.1)
 
 func _on_mouse_exited():
+	$Sprite2D.material = null
 	var tween = create_tween()
 	tween.tween_property($Sprite2D, "scale", original_scale, 0.1)

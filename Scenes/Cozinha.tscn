@@ -6,7 +6,7 @@
 [ext_resource type="Script" uid="uid://c1aebs4yw1i4r" path="res://Scripts/Fogao.gd" id="4_48lo5"]
 [ext_resource type="Texture2D" uid="uid://bqcq0gqvtea5w" path="res://Assets/Maquinas/Fogao.png" id="5_g5quh"]
 [ext_resource type="Script" uid="uid://bvelqtu7x7j6" path="res://Scripts/Cafeteira_italiana.gd" id="6_bfvmw"]
-[ext_resource type="Texture2D" uid="uid://dwy4mblx0ocbn" path="res://Assets/Maquinas/CafeteiraItaliana.png" id="7_k3hp6"]
+[ext_resource type="Texture2D" uid="uid://dodmtyasop635" path="res://Assets/Maquinas/CafeteiraItaliana.png" id="7_k3hp6"]
 [ext_resource type="AudioStream" uid="uid://bwxs6qtrol36p" path="res://Assets/Audio/cartoon-music-soundtrack-ui-bell-cute-twinkle-512981.mp3" id="8_jkwx5"]
 [ext_resource type="Script" uid="uid://bc6h81e0r4gpl" path="res://Scripts/Chaleira.gd" id="9_k72it"]
 [ext_resource type="Texture2D" uid="uid://cx35gccbovlir" path="res://Assets/Maquinas/kettle.png" id="10_dko6b"]
@@ -16,7 +16,7 @@
 [ext_resource type="Script" uid="uid://bbubuxxmohukf" path="res://Scripts/ErvaDeGato.gd" id="14_2435v"]
 [ext_resource type="Texture2D" uid="uid://h3u5hovnomut" path="res://Assets/Comida/icone_ervadegato.png" id="15_ktph1"]
 [ext_resource type="Script" uid="uid://so5k2gbqooym" path="res://Scripts/Lixeira.gd" id="16_smvtr"]
-[ext_resource type="Texture2D" uid="uid://c3m6n0lartgau" path="res://Assets/Maquinas/Lixeira.png" id="17_fhvrm"]
+[ext_resource type="Texture2D" uid="uid://djvqc1ydporyu" path="res://Assets/Maquinas/Lixeira.png" id="17_fhvrm"]
 [ext_resource type="Script" uid="uid://cbb2q0qi3250d" path="res://Scripts/canvas_layer.gd" id="18_o7pb0"]
 [ext_resource type="Texture2D" uid="uid://bj0nyu1jeh0ni" path="res://Assets/UI/real-brasileiro.png" id="19_r7wgi"]
 
@@ -27,10 +27,10 @@ radius = 25.0
 size = Vector2(117, 136)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_nlxo3"]
-size = Vector2(66, 80)
+size = Vector2(70, 84)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_hajuf"]
-size = Vector2(62, 68.5)
+size = Vector2(71, 78)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_23ons"]
 size = Vector2(46, 48)
@@ -148,12 +148,12 @@ position = Vector2(-231, -14)
 script = ExtResource("6_bfvmw")
 
 [node name="Sprite2D" type="Sprite2D" parent="CafeteiraItaliana" unique_id=57990472]
-position = Vector2(391, 404)
-scale = Vector2(0.14843756, 0.14843756)
+position = Vector2(389.5, 402.5)
+scale = Vector2(0.6171875, 0.6171875)
 texture = ExtResource("7_k3hp6")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="CafeteiraItaliana" unique_id=833084369]
-position = Vector2(387, 404)
+position = Vector2(390, 402)
 shape = SubResource("RectangleShape2D_nlxo3")
 
 [node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="CafeteiraItaliana" unique_id=910680322]
@@ -169,7 +169,7 @@ scale = Vector2(0.5996095, 0.5996095)
 texture = ExtResource("10_dko6b")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Chaleira" unique_id=858904603]
-position = Vector2(658, 395.25)
+position = Vector2(656.5, 395)
 shape = SubResource("RectangleShape2D_hajuf")
 
 [node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="Chaleira" unique_id=1367825007]
@@ -212,8 +212,8 @@ position = Vector2(-813, -11)
 script = ExtResource("16_smvtr")
 
 [node name="Sprite2D" type="Sprite2D" parent="Lixeira" unique_id=1086410465]
-position = Vector2(1702, 500.00003)
-scale = Vector2(0.23828119, 0.23828119)
+position = Vector2(1703.5, 501.49997)
+scale = Vector2(1.0078127, 1.0078127)
 texture = ExtResource("17_fhvrm")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Lixeira" unique_id=116648906]
@@ -291,9 +291,9 @@ theme_override_styles/panel = SubResource("StyleBoxFlat_8dlgh")
 
 [node name="TimerLabel" type="Label" parent="CanvasLayer/TimePanel" unique_id=992259379]
 layout_mode = 0
-offset_left = 39.0
+offset_left = 24.0
 offset_top = 8.0
-offset_right = 132.0
+offset_right = 117.0
 offset_bottom = 40.0
 theme_override_colors/font_color = Color(0.32941177, 0.19607843, 0.13725491, 1)
 theme_override_fonts/font = SubResource("FontFile_lchpp")

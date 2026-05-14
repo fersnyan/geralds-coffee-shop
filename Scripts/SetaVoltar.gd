@@ -16,7 +16,7 @@ func fade_out():
 	var layer = CanvasLayer.new()
 	var rect = ColorRect.new()
 	rect.color = Color(0, 0, 0, 0)
-	rect.set_anchors_preset(Control.PRESET_FULL_RECT)
+	rect.position = Vector2.ZERO
 	rect.size = get_viewport().get_visible_rect().size
 	layer.add_child(rect)
 	get_tree().current_scene.add_child(layer)

@@ -5,7 +5,7 @@
 [ext_resource type="Texture2D" uid="uid://cpdldfsvyo5h1" path="res://Assets/Geraldo/GeraldoSpriteCafe.png" id="2_u3s32"]
 [ext_resource type="FontFile" uid="uid://db5faf14i50wy" path="res://Assets/Fonts/PixelifySans-VariableFont_wght.ttf" id="4_ina6a"]
 [ext_resource type="Texture2D" uid="uid://p03j0rfivey" path="res://Assets/UI/Triangulo.png" id="5_tay7t"]
-[ext_resource type="FontFile" path="res://Shader/PixelifySans-VariableFont_wght.ttf" id="7_tay7t"]
+[ext_resource type="FontFile" uid="uid://db5faf14i50wy" path="res://Assets/Fonts/PixelifySans-VariableFont_wght.ttf" id="7_tay7t"]
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_jw2oo"]
 bg_color = Color(0.98039216, 0.8980392, 0.6862745, 1)

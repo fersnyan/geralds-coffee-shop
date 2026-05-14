@@ -4,12 +4,16 @@
 [ext_resource type="Texture2D" uid="uid://cdsan5wn2rl5t" path="res://Assets/Background/MiniGameCozinhar.png" id="1_rxg83"]
 [ext_resource type="Texture2D" uid="uid://dk5xer3ifvguk" path="res://Assets/Maquinas/Frigideira.png" id="2_1r6t2"]
 [ext_resource type="Script" uid="uid://ycrauule0wp4" path="res://Scripts/Espatula.gd" id="3_0xqmf"]
+[ext_resource type="Texture2D" uid="uid://d243s3cpp6ryt" path="res://Assets/Background/background-minigame2.png" id="4_1f5q4"]
 [ext_resource type="Texture2D" uid="uid://bm3uw2vanhhsj" path="res://Assets/Comida/Ingredientes/ManteigaInteira.png" id="4_iuyeg"]
 [ext_resource type="Texture2D" uid="uid://b8guavf5btsml" path="res://Assets/UI/Espatulas.png" id="4_mc383"]
 [ext_resource type="Texture2D" uid="uid://h3u5hovnomut" path="res://Assets/Comida/icone_ervadegato.png" id="4_v1oou"]
 [ext_resource type="Texture2D" uid="uid://dyvf3p5kbaupu" path="res://Assets/Comida/Ingredientes/Acucar.png" id="6_75iwt"]
 [ext_resource type="FontFile" uid="uid://brytemm62wy8j" path="res://Assets/Fonts/PressStart2P-Regular.ttf" id="7_301ti"]
 [ext_resource type="Texture2D" uid="uid://dm8gdvw630sl5" path="res://Assets/UI/BotaoX.png" id="8_75iwt"]
+[ext_resource type="Texture2D" uid="uid://d0v1pyu4lsugi" path="res://Assets/Comida/Ingredientes/flour.png" id="9_flour"]
+[ext_resource type="Texture2D" uid="uid://dtem6ee5ldpvv" path="res://Assets/Comida/Ingredientes/egg.png" id="10_egg"]
+[ext_resource type="Texture2D" uid="uid://hx4w4mfme5fw" path="res://Assets/Comida/Ingredientes/milk.png" id="11_milk"]
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_0xqmf"]
 radius = 174.04597
@@ -45,14 +49,27 @@ size = Vector2(47, 277.5)
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_v1oou"]
 size = Vector2(92, 127)
 
+[sub_resource type="CircleShape2D" id="CircleShape2D_duefp"]
+radius = 187.00267
+
 [node name="MiniGameCozinhar" type="Node2D" unique_id=1461817740]
 script = ExtResource("1_mc383")
 
 [node name="Background" type="TextureRect" parent="." unique_id=1850353163]
 offset_right = 1152.0
-offset_bottom = 650.0
+offset_bottom = 648.0
 texture = ExtResource("1_rxg83")
 expand_mode = 1
+
+[node name="Background2" type="TextureRect" parent="." unique_id=1399338348]
+offset_left = -1152.0
+offset_bottom = 648.0
+texture = ExtResource("4_1f5q4")
+expand_mode = 1
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=537111783]
+position = Vector2(576, 324)
+enabled = true
 
 [node name="Frigideira" type="Area2D" parent="." unique_id=1513975838]
 position = Vector2(410, 300)
@@ -105,36 +122,91 @@ autowrap_mode = 2
 [node name="PainelIngredientes" type="Node2D" parent="." unique_id=750915859]
 
 [node name="Manteiga" type="Area2D" parent="PainelIngredientes" unique_id=1228364385]
+position = Vector2(1045, 180)
 
 [node name="Sprite2D" type="Sprite2D" parent="PainelIngredientes/Manteiga" unique_id=1315217167]
-position = Vector2(1044, 180)
-scale = Vector2(0.12011722, 0.12011722)
+scale = Vector2(0.12, 0.12)
 texture = ExtResource("4_iuyeg")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="PainelIngredientes/Manteiga" unique_id=1040240725]
-position = Vector2(1047, 186)
 shape = SubResource("CircleShape2D_1f5q4")
 
 [node name="ErvaDeGato" type="Area2D" parent="PainelIngredientes" unique_id=1720193343]
+position = Vector2(962, 180)
 
 [node name="Sprite2D" type="Sprite2D" parent="PainelIngredientes/ErvaDeGato" unique_id=1922193749]
-position = Vector2(962, 182)
 texture = ExtResource("4_v1oou")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="PainelIngredientes/ErvaDeGato" unique_id=1902849770]
-position = Vector2(962, 185)
 shape = SubResource("CircleShape2D_iuyeg")
 
 [node name="Acucar" type="Area2D" parent="PainelIngredientes" unique_id=158304172]
+position = Vector2(879, 180)
 
 [node name="Sprite2D" type="Sprite2D" parent="PainelIngredientes/Acucar" unique_id=46368788]
-position = Vector2(879, 178)
-scale = Vector2(0.13476563, 0.13476563)
+scale = Vector2(0.13, 0.13)
 texture = ExtResource("6_75iwt")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="PainelIngredientes/Acucar" unique_id=748263356]
-position = Vector2(877.5, 177)
 shape = SubResource("RectangleShape2D_duefp")
+
+[node name="PainelReceitaCookie" type="Node2D" parent="." unique_id=1805508537]
+
+[node name="ReceitaLabel" type="Label" parent="PainelReceitaCookie" unique_id=155411425]
+offset_left = -309.0
+offset_top = 337.0
+offset_right = -43.0
+offset_bottom = 622.0
+theme_override_colors/font_color = Color(0.41960785, 0.25490198, 0.19607843, 1)
+theme_override_fonts/font = ExtResource("7_301ti")
+theme_override_font_sizes/font_size = 14
+text = "Cookie with Catnip Butter
+
+
+4 flour
+
+
+4 eggs
+
+
+4 milk
+"
+autowrap_mode = 2
+
+[node name="PainelIngredientesCookie" type="Node2D" parent="." unique_id=897423107]
+
+[node name="Flour" type="Area2D" parent="PainelIngredientesCookie" unique_id=1441445726]
+position = Vector2(-273, 180)
+
+[node name="Sprite2D" type="Sprite2D" parent="PainelIngredientesCookie/Flour" unique_id=85749200]
+position = Vector2(1, -1)
+scale = Vector2(0.12734371, 0.12734371)
+texture = ExtResource("9_flour")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="PainelIngredientesCookie/Flour" unique_id=623544792]
+shape = SubResource("CircleShape2D_1f5q4")
+
+[node name="Egg" type="Area2D" parent="PainelIngredientesCookie" unique_id=415432035]
+position = Vector2(-190, 180)
+
+[node name="Sprite2D" type="Sprite2D" parent="PainelIngredientesCookie/Egg" unique_id=37976505]
+position = Vector2(0.44995117, 2.5500488)
+scale = Vector2(0.13886714, 0.13886714)
+texture = ExtResource("10_egg")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="PainelIngredientesCookie/Egg" unique_id=906243177]
+shape = SubResource("CircleShape2D_1f5q4")
+
+[node name="Milk" type="Area2D" parent="PainelIngredientesCookie" unique_id=791207008]
+position = Vector2(-107, 180)
+
+[node name="Sprite2D" type="Sprite2D" parent="PainelIngredientesCookie/Milk" unique_id=112967365]
+position = Vector2(2.0000076, -2.0000076)
+scale = Vector2(0.11171874, 0.11171874)
+texture = ExtResource("11_milk")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="PainelIngredientesCookie/Milk" unique_id=1977547974]
+shape = SubResource("CircleShape2D_1f5q4")
 
 [node name="BotaoX" type="Area2D" parent="." unique_id=123916739]
 
@@ -164,3 +236,12 @@ shape = SubResource("RectangleShape2D_eb12q")
 [node name="CollisionShape2D2" type="CollisionShape2D" parent="Espatula" unique_id=1105132514]
 position = Vector2(0, -123.5)
 shape = SubResource("RectangleShape2D_v1oou")
+
+[node name="Bowl" type="Area2D" parent="." unique_id=774437490]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Bowl" unique_id=128329073]
+position = Vector2(-577, 325)
+shape = SubResource("CircleShape2D_duefp")
+
+[node name="Ingredientes" type="Node2D" parent="Bowl" unique_id=492630953]
+z_index = 2
